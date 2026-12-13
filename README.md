@@ -29,6 +29,12 @@ npm run register-commands                  # /ranking・/stats・/mode を登録
 
 Discord Developer Portal の Interactions Endpoint URL に `https://<worker のドメイン>/interactions` を設定します。
 
+## デプロイ
+
+main にマージすると、GitHub Actions がテストのあとに `wrangler deploy` を実行します。リポジトリの Secrets に `CLOUDFLARE_API_TOKEN` と `CLOUDFLARE_ACCOUNT_ID` が必要です。
+
+D1 のマイグレーションは自動では流さないので、テーブルを変えたときはマージの前に `npm run db:migrate` を実行します。
+
 ## 開発
 
 ```sh
