@@ -11,7 +11,8 @@
     "test": "vitest run",
     "images": "tsx scripts/generate-images.ts",
     "register-commands": "tsx scripts/register-commands.ts",
-    "db:migrate": "wrangler d1 migrations apply onpu-quiz-bot --remote"
+    "db:migrate": "wrangler d1 migrations apply onpu-quiz-bot --remote",
+    "postinstall": "wrangler types"
   },
   "devDependencies": {
     "@napi-rs/canvas": "^1.2.1",
